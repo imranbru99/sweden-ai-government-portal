@@ -1,0 +1,709 @@
+{
+  "name": "Sweden",
+  "slug": "sweden",
+  "iso2": "SE",
+  "accent": "#006AA7",
+  "capital": "Stockholm",
+  "officialName": "Kingdom of Sweden",
+  "tagline": "Regeringskansliet desks for län, kommun and the Tidö agencies",
+  "population": "≈10.6 million",
+  "departmentsOnline": 10,
+  "languages": [
+    "Swedish"
+  ],
+  "heroVariant": "split",
+  "valueProps": [
+    "Follows the Swedish Government Offices, not a  generic municipal set",
+    "Names Försäkringskassan, Skatteverket, CSN and Migrationsverket",
+    "Routes by län and kommun, including Skåne and Norrbotten"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "finance",
+    "justice",
+    "foreign",
+    "defence"
+  ],
+  "nationalFocus": "Försäkringskassan benefits, Skatteverket registration, and CSN study support under the Kristersson government.",
+  "geo": {
+    "levels": [
+      "Län",
+      "Kommun",
+      "Kommundel"
+    ],
+    "regions": [
+      {
+        "name": "Stockholms län",
+        "districts": [
+          {
+            "name": "Stockholm",
+            "areas": [
+              "Norrmalm",
+              "Södermalm"
+            ]
+          },
+          {
+            "name": "Solna",
+            "areas": [
+              "Solna",
+              "Bergshamra"
+            ]
+          },
+          {
+            "name": "Huddinge",
+            "areas": [
+              "Flemingsberg",
+              "Segeltorp"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Västra Götalands län",
+        "districts": [
+          {
+            "name": "Göteborg",
+            "areas": [
+              "Majorna",
+              "Angered"
+            ]
+          },
+          {
+            "name": "Borås",
+            "areas": [
+              "Borås",
+              "Sandared"
+            ]
+          },
+          {
+            "name": "Trollhättan",
+            "areas": [
+              "Trollhättan",
+              "Sjuntorp"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Skåne län",
+        "districts": [
+          {
+            "name": "Malmö",
+            "areas": [
+              "Västra hamnen",
+              "Rosengård"
+            ]
+          },
+          {
+            "name": "Lund",
+            "areas": [
+              "Lund",
+              "Dalby"
+            ]
+          },
+          {
+            "name": "Helsingborg",
+            "areas": [
+              "Helsingborg",
+              "Påarp"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Uppsala län",
+        "districts": [
+          {
+            "name": "Uppsala",
+            "areas": [
+              "Uppsala",
+              "Storvreta"
+            ]
+          },
+          {
+            "name": "Enköping",
+            "areas": [
+              "Enköping",
+              "Grillby"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Östergötlands län",
+        "districts": [
+          {
+            "name": "Linköping",
+            "areas": [
+              "Linköping",
+              "Ljungsbro"
+            ]
+          },
+          {
+            "name": "Norrköping",
+            "areas": [
+              "Norrköping",
+              "Åby"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Jönköpings län",
+        "districts": [
+          {
+            "name": "Jönköping",
+            "areas": [
+              "Jönköping",
+              "Huskvarna"
+            ]
+          },
+          {
+            "name": "Värnamo",
+            "areas": [
+              "Värnamo",
+              "Rydaholm"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Västerbottens län",
+        "districts": [
+          {
+            "name": "Umeå",
+            "areas": [
+              "Umeå",
+              "Holmsund"
+            ]
+          },
+          {
+            "name": "Skellefteå",
+            "areas": [
+              "Skellefteå",
+              "Ursviken"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Norrbottens län",
+        "districts": [
+          {
+            "name": "Luleå",
+            "areas": [
+              "Luleå",
+              "Gammelstad"
+            ]
+          },
+          {
+            "name": "Kiruna",
+            "areas": [
+              "Kiruna",
+              "Jukkasjärvi"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Constitutional monarchy and parliamentary democracy. The Riksdag legislates, the monarch is head of state, and the Government (regeringen) holds executive power.",
+  "executive": "Checked 2 December 2026: King Carl XVI Gustaf is head of state. Prime Minister Ulf Kristersson leads the Moderate–Christian Democrat–Liberal cabinet, in office since 18 October 2022 with Sweden Democrat support under the Tidö Agreement.",
+  "repoDescription": "Citizen desk for Sweden following the Government Offices under Prime Minister Ulf Kristersson, including Försäkringskassan, Skatteverket and the Ministry of Health and Social Affairs. By Imran Ahmed (imrandev.bd).",
+  "sources": [
+    "https://www.regeringen.se/",
+    "https://www.forsakringskassan.se/",
+    "https://www.skatteverket.se/"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health and Social Affairs",
+      "icon": "HeartPulse",
+      "description": "Socialdepartementet sets health and social-insurance policy. Försäkringskassan pays benefits, and the National Board of Health and Welfare and the Public Health Agency issue the professional and disease-control rules.",
+      "services": [
+        {
+          "name": "Försäkringskassan parental benefit",
+          "description": "Claim föräldrapenning from Försäkringskassan for a child registered in Sweden."
+        },
+        {
+          "name": "1177 care guide",
+          "description": "Use 1177 for care guidance and to read a regional health record where the region offers it."
+        },
+        {
+          "name": "Sickness benefit claim",
+          "description": "Apply for sjukpenning through Försäkringskassan when a doctor has certified incapacity."
+        }
+      ],
+      "commonIssues": [
+        "Försäkringskassan parental benefit does not show the applicant in Sweden",
+        "1177 care guide was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Health and Social Affairs record"
+      ],
+      "documentTips": [
+        "Start Försäkringskassan parental benefit only after the identity document matches the spelling held by Ministry of Health and Social Affairs.",
+        "Keep the receipt for 1177 care guide; local counters in Sweden ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Försäkringskassan parental benefit",
+          "steps": [
+            {
+              "title": "Confirm Försäkringskassan parental benefit",
+              "body": "Check that Ministry of Health and Social Affairs is the body that accepts Försäkringskassan parental benefit for a resident of Sweden, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Försäkringskassan parental benefit. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Försäkringskassan parental benefit and save the reference number. Use it if you later ask about Sickness benefit claim."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education and Research",
+      "icon": "GraduationCap",
+      "description": "Utbildningsdepartementet covers schools, higher education and research. CSN pays study support, and the Swedish Council for Higher Education handles admissions and recognition.",
+      "services": [
+        {
+          "name": "CSN study support",
+          "description": "Apply for studiemedel from CSN for studies in Sweden or an approved programme abroad."
+        },
+        {
+          "name": "Universityadmissions.se",
+          "description": "Submit a higher-education application through the national admissions service."
+        },
+        {
+          "name": "Foreign qualification recognition",
+          "description": "Ask the Swedish Council for Higher Education to recognise a foreign diploma."
+        }
+      ],
+      "commonIssues": [
+        "CSN study support does not show the applicant in Sweden",
+        "Universityadmissions.se was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Education and Research record"
+      ],
+      "documentTips": [
+        "Start CSN study support only after the identity document matches the spelling held by Ministry of Education and Research.",
+        "Keep the receipt for Universityadmissions.se; local counters in Sweden ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File CSN study support",
+          "steps": [
+            {
+              "title": "Confirm CSN study support",
+              "body": "Check that Ministry of Education and Research is the body that accepts CSN study support for a resident of Sweden, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for CSN study support. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit CSN study support and save the reference number. Use it if you later ask about Foreign qualification recognition."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance",
+      "icon": "Banknote",
+      "description": "Finansdepartementet prepares the budget. Skatteverket handles tax, population registration and ID cards used across the agencies.",
+      "services": [
+        {
+          "name": "Skatteverket income-tax return",
+          "description": "File the income declaration in Skatteverket's e-service."
+        },
+        {
+          "name": "Population registration",
+          "description": "Register a move or a birth in the population register Skatteverket keeps."
+        },
+        {
+          "name": "Swedish ID card",
+          "description": "Apply for a nationellt identitetskort at a Skatteverket office."
+        }
+      ],
+      "commonIssues": [
+        "Skatteverket income-tax return does not show the applicant in Sweden",
+        "Population registration was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Finance record"
+      ],
+      "documentTips": [
+        "Start Skatteverket income-tax return only after the identity document matches the spelling held by Ministry of Finance.",
+        "Keep the receipt for Population registration; local counters in Sweden ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Skatteverket income-tax return",
+          "steps": [
+            {
+              "title": "Confirm Skatteverket income-tax return",
+              "body": "Check that Ministry of Finance is the body that accepts Skatteverket income-tax return for a resident of Sweden, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Skatteverket income-tax return. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Skatteverket income-tax return and save the reference number. Use it if you later ask about Swedish ID card."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "justice",
+      "name": "Ministry of Justice",
+      "icon": "Scale",
+      "description": "Justitiedepartementet covers courts, public prosecution, police policy and migration legislation. Migrationsverket decides residence cases.",
+      "services": [
+        {
+          "name": "Migrationsverket residence case",
+          "description": "File or follow a residence permit at Migrationsverket."
+        },
+        {
+          "name": "Court case number",
+          "description": "Find a case at the court named in a summons."
+        },
+        {
+          "name": "Police report",
+          "description": "File a police report with Polismyndigheten and keep the diary number."
+        }
+      ],
+      "commonIssues": [
+        "Migrationsverket residence case does not show the applicant in Sweden",
+        "Court case number was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Justice record"
+      ],
+      "documentTips": [
+        "Start Migrationsverket residence case only after the identity document matches the spelling held by Ministry of Justice.",
+        "Keep the receipt for Court case number; local counters in Sweden ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Migrationsverket residence case",
+          "steps": [
+            {
+              "title": "Confirm Migrationsverket residence case",
+              "body": "Check that Ministry of Justice is the body that accepts Migrationsverket residence case for a resident of Sweden, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Migrationsverket residence case. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Migrationsverket residence case and save the reference number. Use it if you later ask about Police report."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "foreign",
+      "name": "Ministry for Foreign Affairs",
+      "icon": "Globe",
+      "description": "Utrikesdepartementet runs foreign policy and consular protection for Swedish citizens abroad. Passports are issued by the police.",
+      "services": [
+        {
+          "name": "Consular assistance",
+          "description": "Contact a Swedish embassy or consulate in an emergency abroad."
+        },
+        {
+          "name": "Passport at the Police Authority",
+          "description": "Book a passport application with Polismyndigheten, which issues Swedish passports."
+        },
+        {
+          "name": "Travel advice",
+          "description": "Read the foreign ministry's travel advice for a country before a trip."
+        }
+      ],
+      "commonIssues": [
+        "Consular assistance does not show the applicant in Sweden",
+        "Passport at the Police Authority was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry for Foreign Affairs record"
+      ],
+      "documentTips": [
+        "Start Consular assistance only after the identity document matches the spelling held by Ministry for Foreign Affairs.",
+        "Keep the receipt for Passport at the Police Authority; local counters in Sweden ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Consular assistance",
+          "steps": [
+            {
+              "title": "Confirm Consular assistance",
+              "body": "Check that Ministry for Foreign Affairs is the body that accepts Consular assistance for a resident of Sweden, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Consular assistance. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Consular assistance and save the reference number. Use it if you later ask about Travel advice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "defence",
+      "name": "Ministry of Defence",
+      "icon": "Shield",
+      "description": "Försvarsdepartementet directs defence policy and the Swedish Armed Forces, including total defence and conscription.",
+      "services": [
+        {
+          "name": "Conscription notice",
+          "description": "Respond to a muster or conscription notice from the Swedish Defence Conscription and Assessment Agency."
+        },
+        {
+          "name": "Armed Forces recruitment",
+          "description": "Apply to a professional post advertised by the Swedish Armed Forces."
+        },
+        {
+          "name": "Home-guard query",
+          "description": "Ask the Home Guard about a local commitment."
+        }
+      ],
+      "commonIssues": [
+        "Conscription notice does not show the applicant in Sweden",
+        "Armed Forces recruitment was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Defence record"
+      ],
+      "documentTips": [
+        "Start Conscription notice only after the identity document matches the spelling held by Ministry of Defence.",
+        "Keep the receipt for Armed Forces recruitment; local counters in Sweden ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Conscription notice",
+          "steps": [
+            {
+              "title": "Confirm Conscription notice",
+              "body": "Check that Ministry of Defence is the body that accepts Conscription notice for a resident of Sweden, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Conscription notice. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Conscription notice and save the reference number. Use it if you later ask about Home-guard query."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "climate",
+      "name": "Ministry of Climate and Enterprise",
+      "icon": "Factory",
+      "description": "Klimat- och näringslivsdepartementet covers climate, energy, enterprise and the companies registry work that Bolagsverket performs.",
+      "services": [
+        {
+          "name": "Bolagsverket company registration",
+          "description": "Register a limited company at Bolagsverket."
+        },
+        {
+          "name": "Environmental permit pointer",
+          "description": "Find whether a project needs a permit from a land and environment court or a county board."
+        },
+        {
+          "name": "Energy support query",
+          "description": "Ask which enterprise energy scheme is open for a firm in Sweden."
+        }
+      ],
+      "commonIssues": [
+        "Bolagsverket company registration does not show the applicant in Sweden",
+        "Environmental permit pointer was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Climate and Enterprise record"
+      ],
+      "documentTips": [
+        "Start Bolagsverket company registration only after the identity document matches the spelling held by Ministry of Climate and Enterprise.",
+        "Keep the receipt for Environmental permit pointer; local counters in Sweden ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Bolagsverket company registration",
+          "steps": [
+            {
+              "title": "Confirm Bolagsverket company registration",
+              "body": "Check that Ministry of Climate and Enterprise is the body that accepts Bolagsverket company registration for a resident of Sweden, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Bolagsverket company registration. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Bolagsverket company registration and save the reference number. Use it if you later ask about Energy support query."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "rural",
+      "name": "Ministry of Rural Affairs and Infrastructure",
+      "icon": "Train",
+      "description": "Landsbygds- och infrastrukturdepartementet covers agriculture, food, transport and broadband. The Swedish Transport Agency and the Board of Agriculture are the citizen-facing agencies.",
+      "services": [
+        {
+          "name": "Transportstyrelsen driving licence",
+          "description": "Renew or replace a körkort through the Swedish Transport Agency."
+        },
+        {
+          "name": "Board of Agriculture payment",
+          "description": "Submit a farm payment to the Swedish Board of Agriculture."
+        },
+        {
+          "name": "Vehicle ownership notice",
+          "description": "Notify Transportstyrelsen when a vehicle changes owner."
+        }
+      ],
+      "commonIssues": [
+        "Transportstyrelsen driving licence does not show the applicant in Sweden",
+        "Board of Agriculture payment was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Rural Affairs and Infrastructure record"
+      ],
+      "documentTips": [
+        "Start Transportstyrelsen driving licence only after the identity document matches the spelling held by Ministry of Rural Affairs and Infrastructure.",
+        "Keep the receipt for Board of Agriculture payment; local counters in Sweden ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Transportstyrelsen driving licence",
+          "steps": [
+            {
+              "title": "Confirm Transportstyrelsen driving licence",
+              "body": "Check that Ministry of Rural Affairs and Infrastructure is the body that accepts Transportstyrelsen driving licence for a resident of Sweden, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Transportstyrelsen driving licence. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Transportstyrelsen driving licence and save the reference number. Use it if you later ask about Vehicle ownership notice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "culture",
+      "name": "Ministry of Culture",
+      "icon": "Landmark",
+      "description": "Kulturdepartementet funds culture, media, democracy policy and the heritage boards.",
+      "services": [
+        {
+          "name": "Heritage permit",
+          "description": "Ask the county administrative board for a permit affecting a listed building."
+        },
+        {
+          "name": "Culture grant",
+          "description": "Apply to a culture grant published by the Swedish Arts Council."
+        },
+        {
+          "name": "Media support query",
+          "description": "Ask whether a newsroom qualifies for media support."
+        }
+      ],
+      "commonIssues": [
+        "Heritage permit does not show the applicant in Sweden",
+        "Culture grant was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Culture record"
+      ],
+      "documentTips": [
+        "Start Heritage permit only after the identity document matches the spelling held by Ministry of Culture.",
+        "Keep the receipt for Culture grant; local counters in Sweden ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Heritage permit",
+          "steps": [
+            {
+              "title": "Confirm Heritage permit",
+              "body": "Check that Ministry of Culture is the body that accepts Heritage permit for a resident of Sweden, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Heritage permit. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Heritage permit and save the reference number. Use it if you later ask about Media support query."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "employment",
+      "name": "Ministry of Employment",
+      "icon": "Briefcase",
+      "description": "Arbetsmarknadsdepartementet sets labour-market policy. Arbetsförmedlingen registers jobseekers and the Work Environment Authority handles safety.",
+      "services": [
+        {
+          "name": "Arbetsförmedlingen registration",
+          "description": "Register as a jobseeker with the Swedish Public Employment Service."
+        },
+        {
+          "name": "A-kassa pointer",
+          "description": "Find which unemployment fund matches a former occupation."
+        },
+        {
+          "name": "Work-environment complaint",
+          "description": "Report a workplace hazard to the Swedish Work Environment Authority."
+        }
+      ],
+      "commonIssues": [
+        "Arbetsförmedlingen registration does not show the applicant in Sweden",
+        "A-kassa pointer was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Employment record"
+      ],
+      "documentTips": [
+        "Start Arbetsförmedlingen registration only after the identity document matches the spelling held by Ministry of Employment.",
+        "Keep the receipt for A-kassa pointer; local counters in Sweden ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Arbetsförmedlingen registration",
+          "steps": [
+            {
+              "title": "Confirm Arbetsförmedlingen registration",
+              "body": "Check that Ministry of Employment is the body that accepts Arbetsförmedlingen registration for a resident of Sweden, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Arbetsförmedlingen registration. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Arbetsförmedlingen registration and save the reference number. Use it if you later ask about Work-environment complaint."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
